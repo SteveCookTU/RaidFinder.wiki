@@ -30,4 +30,6 @@ The bot will either stop once results are found or the stop button is clicked.
 
 **During the search process, you can change filters and frame range at any time. Unchangeable items are locked while the bot is working.**
 
+![image](https://user-images.githubusercontent.com/1857949/113517765-05133800-9550-11eb-961c-aafc7c556418.png)
+
 ![image](https://user-images.githubusercontent.com/1857949/113517637-350e0b80-954f-11eb-8426-272e48ef8cf5.png)
