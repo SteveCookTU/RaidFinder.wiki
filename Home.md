@@ -11,10 +11,10 @@ Even though the bot system has been thoroughly tested, we are not reliable for a
 * Dump the latest wild area event directly from the console for use in RaidFinder
 
 ## Bots
-* RaidFinder - useful to softreset Den Seed (Event Raids, Rare Beam Raids, perfect IVs, Shininess at low frames, etc.)
-* StarsFinder - useful to softreset Den Species + Stars
+* RaidFinder - useful for soft-resetting Den Seed (Event Raids, Rare Beam Raids, perfect IVs, Shininess at low frames, etc.)
+* StarsFinder - useful for soft-resetting Den Species + Stars
 * WattFarmer - useful for farming watts from dens
-* LegendaryFinder - useful to softreset Legendary (incoming...)
+* LegendaryFinder - useful for soft-resetting Legendary (incoming...)
 
 ## Recommended Utilities
 * [ldn_mitm](https://github.com/spacemeowx2/ldn_mitm) - Allows for an open connection to the switch while on local communication.
